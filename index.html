@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Chatbot</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="floating circle"></div>
+<div class="floating square"></div>
+<div class="floating triangle"></div>
+
+
+
+
+
+<div class="chat-container">
+
+  <div class="chat-header">
+    <h5 style="color: black;">🤖 AI Chatbot</h5>
+    <p><h2><i>Always Online</i></h2></p>
+  </div>
+
+  <div id="messages" class="chat-body"></div>
+
+  <div class="chat-input">
+    <input id="input" type="text" placeholder="Type your message..." />
+    <button onclick="send()">Send</button>
+  </div>
+
+  <div class="controls">
+    <button onclick="newChat()">New Chat</button>
+    <button onclick="deleteHistory()">Delete History</button>
+  </div>
+
+  <div class="export-buttons">
+    <button onclick="exportCSV()">CSV</button>
+    <button onclick="exportExcel()">Excel</button>
+    <button onclick="exportPDF()">PDF</button>
+  </div>
+
+  <div class="history-panel">
+    <h4>Chat History</h4>
+    <div id="history"></div>
+  </div>
+
+</div>
+
+<script src="intents.js"></script>
+<script src="storage.js"></script>
+<script src="export.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
